@@ -21,3 +21,24 @@ __pycache__/
 *.log
 # Local tool config
 .mcp.json
+# Marketplace / Fab assets (too large for GitHub; re-download from Fab)
+Content/Fab/
+Content/SeyeonjeongPavilion/
+Content/Megaplant_Library/
+# Editor helper scripts and notes (kept locally, not part of the submission)
+SourceArt/**/*.py
+SourceArt/**/*.t3d
+SourceArt/**/*.ps1
+SourceArt/**/*.sh
+SourceArt/**/*.json
+SourceArt/**/*.txt
+SourceArt/**/*.md
+SourceArt/**/graphs/
+SourceArt/**/bak_*/
+SourceArt/**/rejected_*/
+SourceArt/Level4/*.jpg
+Docs/
+# Preview screenshots (kept locally)
+SourceArt/**/screens/
+SourceArt/Kenesary/*.png
+SourceArt/Kenesary/*.jpg
