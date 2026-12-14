@@ -12,63 +12,11 @@
 			]
 		},
 		{
-			"Name": "GameplayStateTree",
-			"Enabled": true
-		},
-		{
 			"Name": "PythonScriptPlugin",
-			"Enabled": true
-		},
-		{
-			"Name": "EnvironmentQueryEditor",
-			"Enabled": false
-		},
-		{
-			"Name": "AISupport",
-			"Enabled": false
-		},
-		{
-			"Name": "MetaHuman",
 			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Linux"
+			"TargetAllowList": [
+				"Editor"
 			]
-		},
-		{
-			"Name": "MetaHumanCalibrationDiagnostics",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64"
-			]
-		},
-		{
-			"Name": "MetaHumanCalibrationProcessing",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Linux"
-			]
-		},
-		{
-			"Name": "MetaHumanCoreTech",
-			"Enabled": true,
-			"SupportedTargetPlatforms": [
-				"Win64",
-				"Linux"
-			]
-		},
-		{
-			"Name": "MetaHumanCharacter",
-			"Enabled": true
-		},
-		{
-			"Name": "MetaHumanCharacterUAF",
-			"Enabled": true
-		},
-		{
-			"Name": "MetaHumanLiveLink",
-			"Enabled": true
 		}
 	]
 }

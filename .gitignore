@@ -42,3 +42,7 @@ Docs/
 SourceArt/**/screens/
 SourceArt/Kenesary/*.png
 SourceArt/Kenesary/*.jpg
+
+# Packaged builds and local backups
+Windows/
+*.bak_*
